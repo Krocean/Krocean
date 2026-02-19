@@ -1,7 +1,7 @@
-<h1 align="center">안녕하세요, 정바다입니다</h1>
+<h1 align="center">정바다입니다</h1>
 
 <p align="center">
-  AI 서비스 개발에 관심있는 풀스택 개발자
+  AI 서비스 개발 및 풀스택 개발자입니다.
 </p>
 
 ---
