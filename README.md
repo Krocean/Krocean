@@ -1,53 +1,27 @@
-<h1 align="center">정바다입니다</h1>
+<p><a href="https://github.com/Krocean/PPHTML-BD"><picture><source media="(prefers-color-scheme: dark) and (min-width: 641px)" srcset="https://raw.githubusercontent.com/Krocean/Krocean/main/assets/hero-dark.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Krocean/Krocean/main/assets/hero-phone-dark.svg"><source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Krocean/Krocean/main/assets/hero-phone-light.svg"><img src="https://raw.githubusercontent.com/Krocean/Krocean/main/assets/hero-light.svg" width="100%" alt="Krocean. PowerPoint 와 Excel 안에서 웹 페이지가 그대로 동작합니다. 편집 화면의 슬라이드가 슬라이드 쇼를 시작하면 움직이는 웹 페이지로 바뀌는 그림과 주요 수치"></picture></a></p>
 
-<p align="center">
-  AI 서비스 개발 및 풀스택 개발자입니다.
-</p>
+PowerPoint 슬라이드 쇼와 Excel 시트 안에서 웹 페이지를 그대로 실행하는 AI 에이전트 스킬을 개발합니다.
+Claude Code · Codex · Gemini CLI 에서 동작하며, 결과물은 서버나 애드인 없이 열리는 `.pptm` · `.xlsm` 단일 파일입니다.
 
----
+<sub>I build AI agent skills that run live web pages inside PowerPoint slide shows and Excel worksheets. They work with Claude Code, Codex and Gemini CLI, and the output is a single file that needs no server and no add-in.</sub>
 
-### Tech Stack
+**[라이브 데모](https://krocean.github.io/ppt-html-examples/)** &nbsp;·&nbsp; [예제 덱 100개](https://krocean.github.io/ppt-html-100-decks/) &nbsp;·&nbsp; [Discussions](https://github.com/Krocean/PPHTML-BD/discussions)
 
-**Frontend**
+### 프로젝트
 
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+<p><a href="https://github.com/Krocean/PPHTML-BD"><picture><source media="(prefers-color-scheme: dark) and (min-width: 641px)" srcset="https://raw.githubusercontent.com/Krocean/Krocean/main/assets/ch1-dark.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Krocean/Krocean/main/assets/ch1-phone-dark.svg"><source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Krocean/Krocean/main/assets/ch1-phone-light.svg"><img src="https://raw.githubusercontent.com/Krocean/Krocean/main/assets/ch1-light.svg" width="100%" alt="PPHTML-BD: PowerPoint 슬라이드 쇼 안에서 웹 페이지를 그대로 실행"></picture></a><br><a href="https://github.com/Krocean/PPHTML-BD"><img src="https://raw.githubusercontent.com/Krocean/PPHTML-BD/main/assets/demo.gif" width="100%" alt="PowerPoint 편집 화면에서 슬라이드 쇼를 시작하면 슬라이드마다 웹 페이지가 그 자리에서 움직이는 실제 녹화 화면"></a></p>
 
-**Backend**
+<sub>실제 PowerPoint 슬라이드 쇼를 녹화한 화면입니다. 화면 속 덱은 각 회사와 관계없는 비공식 디자인 오마주 예시입니다. · [예시 덱 18개](https://github.com/Krocean/ppt-html-examples)</sub>
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
+<p><a href="https://github.com/Krocean/XLHTML-BD"><picture><source media="(prefers-color-scheme: dark) and (min-width: 641px)" srcset="https://raw.githubusercontent.com/Krocean/Krocean/main/assets/ch2-dark.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Krocean/Krocean/main/assets/ch2-phone-dark.svg"><source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Krocean/Krocean/main/assets/ch2-phone-light.svg"><img src="https://raw.githubusercontent.com/Krocean/Krocean/main/assets/ch2-light.svg" width="49.4%" alt="XLHTML-BD: Excel 시트 위의 HTML, 셀과 양방향 연결"></picture></a><a href="https://github.com/Krocean/ppt-html-100-decks"><picture><source media="(prefers-color-scheme: dark) and (min-width: 641px)" srcset="https://raw.githubusercontent.com/Krocean/Krocean/main/assets/ch3-dark.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Krocean/Krocean/main/assets/ch3-phone-dark.svg"><source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Krocean/Krocean/main/assets/ch3-phone-light.svg"><img src="https://raw.githubusercontent.com/Krocean/Krocean/main/assets/ch3-light.svg" width="50.5%" alt="ppt-html-100-decks: 발표 장르 100가지의 예제 덱"></picture></a><br><a href="https://github.com/Krocean/XLHTML-BD"><img src="https://raw.githubusercontent.com/Krocean/XLHTML-BD/main/assets/demo.gif" width="49.4%" alt="엑셀 시트의 표 옆에서 웹 페이지가 움직이고, 셀을 고치면 페이지가, 페이지를 만지면 셀이 바뀌는 실제 화면"></a><a href="https://krocean.github.io/ppt-html-100-decks/"><img src="https://raw.githubusercontent.com/Krocean/Krocean/main/assets/decks-wall.webp" width="50.5%" alt="장르별 예제 덱 100개의 첫 장을 모아 놓은 화면"></a></p>
 
-**Database & AI**
+<sub>왼쪽은 실제 Excel 창을 그대로 찍은 화면입니다(수치는 예시). 오른쪽은 발표 장르 100가지를 하나씩 만든 예제 덱의 첫 장입니다.</sub>
 
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
+### 정보
 
-**DevOps**
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-
----
-
-### Projects
-
-| 프로젝트 | 설명 | 기술 스택 |
-|----------|------|----------|
-| [SmartDescAI](https://github.com/Krocean/smartdesc-ai) | AI 기반 스마트스토어 상품 설명 자동 생성 | Next.js, Supabase, Google GenAI |
-| [Asso AI](https://github.com/Asso-ai/asso_ai) | AI 기반 서비스 플랫폼 | Python, React, STT |
-
----
-
-### TIL
-
-매일 배운 것을 기록하고 있습니다 → [**TIL Repository**](https://github.com/Krocean/til)
-
----
-
-<p align="center">
-  <img src="https://github-readme-stats-sigma-wheat-gjusz10hqh.vercel.app/api?username=Krocean&show_icons=true&theme=default&hide_border=true&count_private=true" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Krocean&theme=default&hide_border=true" width="48%" />
-</p>
+<table>
+<tr><td nowrap><b>분야</b></td><td>Office 문서 안에서 동작하는 웹 페이지 · AI 에이전트 스킬</td></tr>
+<tr><td nowrap><b>기술</b></td><td>PowerShell · VBA · WebView2 · JavaScript</td></tr>
+<tr><td nowrap><b>에이전트</b></td><td>Claude Code · Codex · Gemini CLI</td></tr>
+<tr><td nowrap><b>문의</b></td><td><a href="https://github.com/Krocean/PPHTML-BD/discussions">Discussions</a> · <a href="https://github.com/Krocean/PPHTML-BD/issues">Issues</a></td></tr>
+</table>

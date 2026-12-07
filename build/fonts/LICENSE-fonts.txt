@@ -1,0 +1,8 @@
+The font file in this folder is a subset (fewer characters, otherwise unchanged) of an openly licensed font.
+build.py reads the letter outlines from it to draw the pictures in assets/.
+Copyright and licence statement carried by the original font:
+
+Pretendard-VF.subset.ttf  (Pretendard Variable)
+  Copyright (c) 2023 Kil Hyung-jin
+  This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL
+  http://scripts.sil.org/OFL
