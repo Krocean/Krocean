@@ -1,8 +1,15 @@
-The font file in this folder is a subset (fewer characters, otherwise unchanged) of an openly licensed font.
-build.py reads the letter outlines from it to draw the pictures in assets/.
-Copyright and licence statement carried by the original font:
+build.py reads the letter outlines from the font files in this folder to draw the pictures in assets/.
+Both fonts are openly licensed. Copyright and licence statement carried by each:
 
 Pretendard-VF.subset.ttf  (Pretendard Variable)
+  A subset (fewer characters, otherwise unchanged) of the original font.
   Copyright (c) 2023 Kil Hyung-jin
   This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL
   http://scripts.sil.org/OFL
+
+STIXGeneralItalic.ttf  (STIXGeneral-Italic, Version 1.0.0)
+  The file as the matplotlib project distributes it, unchanged. It is used only for the two
+  product names in the headline of the hero.
+  Copyright (c) 2001-2010 by the STI Pub Companies
+  Licensed under the STIX Font License (based on the SIL Open Font License); the full text,
+  with matplotlib's note on how the file was converted, is in LICENSE-STIX.txt.
