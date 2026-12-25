@@ -1,8 +1,8 @@
 {
-  "stars_total": 261,
+  "stars_total": 263,
   "repos": {
     "PPHTML-BD": {
-      "stars": 211,
+      "stars": 212,
       "release": "v3.7.0"
     },
     "XLHTML-BD": {
@@ -10,7 +10,7 @@
       "release": "v0.2.0"
     },
     "ppt-html-100-decks": {
-      "stars": 15,
+      "stars": 16,
       "release": "v1.0"
     }
   }
